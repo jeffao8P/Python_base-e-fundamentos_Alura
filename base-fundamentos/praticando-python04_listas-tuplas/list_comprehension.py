@@ -69,7 +69,6 @@ def ex8():
 
 def ex9():
     print()
-    print()
 
 def ex10():
     print()
@@ -107,7 +106,7 @@ def seleciona(n):
 os.system('cls')     
 
 
-ex = 8; seleciona(ex)
+ex = 9; seleciona(ex)
 
 
 # try: ex = int(input('Selecione o exercício desejado: ')); seleciona(ex)
