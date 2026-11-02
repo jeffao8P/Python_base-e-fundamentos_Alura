@@ -68,6 +68,7 @@ def ex8():
     print()
 
 def ex9():
+
     print()
 
 def ex10():
@@ -104,8 +105,6 @@ def seleciona(n):
 
 
 os.system('cls')     
-
-
 ex = 9; seleciona(ex)
 
 
