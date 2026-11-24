@@ -61,7 +61,29 @@ def t2():
     print(fibo)
     print()
 
+    print('\n')
+    n1 = 0
+    n2 = 1
+    cont = 0
+
 def t3():
+    # Diferença de Tamanha de Lista pra Tuplas
+    print(().__sizeof__()) # Tupla
+    print([].__sizeof__()) # Lista
+
+    caelum_coordenadas = (-23.588254, -46.632477) # Determinando as coordenadas
+    print(caelum_coordenadas) # Imprimindo Coordenadas
+    print(type(caelum_coordenadas)) #Tipo da tupla
+
+    # Nomeando Tuplas
+    from collections import namedtuple
+    Coordenadas = namedtuple('Coordenadas', ['latitude', 'longitude'])
+    caelum_coordenadas = Coordenadas(latitude= -23.588254, longitude= -46.632477)
+    print(caelum_coordenadas[0])
+    print(caelum_coordenadas[1])
+    print(caelum_coordenadas.latitude)
+    print(caelum_coordenadas.longitude)
+    print()
     print
 
 def t4():
